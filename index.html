@@ -135,6 +135,23 @@
   }
   .bloco > p.intro { margin-top: 8px; font-size: 15px; color: var(--creme-suave); }
 
+  .prova { margin-top: 12px; display: inline-flex; flex-wrap: wrap; justify-content: center; gap: 6px 14px; font-size: 13.5px; color: var(--creme-suave); }
+  .prova b { color: var(--luz); font-weight: 800; }
+  .prova .data { flex-basis: 100%; font-size: 11.5px; opacity: .75; }
+  .vantagens { list-style: none; margin-top: 14px; display: grid; gap: 8px; }
+  .vantagens li { display: flex; gap: 10px; align-items: flex-start; font-size: 15px; color: var(--creme-suave); }
+  .vantagens li::before { content: ""; flex: none; width: 8px; height: 8px; margin-top: 7px; border-radius: 50%; background: var(--limao); }
+  .comece { list-style: none; margin-top: 14px; }
+  .comece li { border-top: 1px solid var(--linha); }
+  .comece li:last-child { border-bottom: 1px solid var(--linha); }
+  .comece a { display: flex; align-items: center; gap: 14px; padding: 12px 0; }
+  .comece img, .comece .icone-cafe { flex: none; width: 54px; height: 72px; border-radius: 10px; object-fit: cover; }
+  .comece .icone-cafe { display: grid; place-items: center; background: var(--palco-2); border: 1px solid var(--linha); color: var(--luz); }
+  .comece .icone-cafe svg { width: 26px; height: 26px; }
+  .comece b { display: block; font-size: 16px; color: var(--creme); }
+  .comece .linha-fina { display: block; font-size: 14px; color: var(--creme-suave); }
+  .comece .tag { display: inline-block; margin-bottom: 2px; font-size: 11.5px; font-weight: 700; color: var(--luz); }
+
   /* Episódio em destaque */
   .destaque {
     display: flex; align-items: center; gap: 14px;
@@ -201,6 +218,7 @@
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
         @amordeniet
       </a>
+      <p class="prova"><span><b>11,3 mil</b> seguidores</span><span>episódio com <b>123 mil</b> visualizações</span><span>tudo no orgânico</span><span class="data">Instagram do @amordeniet, 13/12/2026</span></p>
     </div>
   </header>
 
@@ -219,21 +237,33 @@
           <span>Dá o play: o Niet explica</span>
         </button>
       </div>
-      <p><strong>Lá a plateia também sobe no palco.</strong> Conta a história mais absurda que tu já viveu com teu cachorro, ri das dos outros e vê os episódios antes de todo mundo.</p>
+      <p><strong>Lá a plateia também sobe no palco.</strong></p>
+      <ul class="vantagens">
+        <li>Conta a história mais absurda que tu já viveu com teu cachorro.</li>
+        <li>Ri das histórias dos outros tutores e manda a tua.</li>
+        <li>Vê os episódios do Niet antes de todo mundo.</li>
+      </ul>
       <a class="botao-limao" href="https://www.amordecao.com.br/comunidade/8283c8f0-a9f9-499a-838f-7637f11a5d1d?utm_source=influenciador&amp;utm_medium=botao&amp;utm_campaign=niet-pagina">Bora, quero entrar</a>
     </div>
   </section>
 
-  <!-- 2. Episódio em destaque -->
-  <section class="bloco" aria-labelledby="t-destaque">
-    <h2 id="t-destaque">O que bombou</h2>
-    <a class="destaque" href="https://www.instagram.com/reel/Dgs3dmDhpcW/">
-      <span class="play" aria-hidden="true"><svg viewBox="0 0 24 24" fill="#F2E8CC"><path d="M7 4.5v15l13-7.5z"/></svg></span>
-      <span>
-        <b>Eu que adotei ele</b>
-        <span class="linha-fina">113 mil pessoas viram. Ele ainda acha que me escolheu.</span>
-      </span>
-    </a>
+  <!-- 2. Comece por aqui -->
+  <section class="bloco" aria-labelledby="t-comece">
+    <h2 id="t-comece">Comece por aqui</h2>
+    <ul class="comece">
+      <li><a href="https://www.instagram.com/amordeniet/reel/Dgs3dmDhpcW/">
+        <img src="img/ep13.jpg" alt="" width="54" height="72" loading="lazy">
+        <span><span class="tag">O campeão</span><b>Eu que adotei ele</b><span class="linha-fina">123 mil pessoas viram. Ele ainda acha que me escolheu.</span></span>
+      </a></li>
+      <li><a href="https://www.instagram.com/amordeniet/reel/DgvdAAqOItE/">
+        <img src="img/ep14.jpg" alt="" width="54" height="72" loading="lazy">
+        <span><span class="tag">Série em 2 partes</span><b>Fui rebaixado</b><span class="linha-fina">Descobri pelo ultrassom que perdi o cargo de neném da casa.</span></span>
+      </a></li>
+      <li><a href="https://www.instagram.com/amordeniet/reel/Dgh6z3Lu46I/">
+        <span class="icone-cafe" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9h13v5a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5z"/><path d="M17 11h1.5a2.5 2.5 0 0 1 0 5H17"/><path d="M8 3c0 1.5 1 1.5 1 3M12 3c0 1.5 1 1.5 1 3"/></svg></span>
+        <span><span class="tag">Folga do palco</span><b>A patroa fazendo café</b><span class="linha-fina">A Amora trabalha e eu só atrapalho. Viciaram na patroa.</span></span>
+      </a></li>
+    </ul>
   </section>
 
   <!-- 3. Lojinha com links de afiliado — ESCONDIDA até definir os produtos e programas (pedido do usuário, 23/11/2026).
@@ -269,9 +299,10 @@
   <!-- 4. Parcerias -->
   <section class="bloco" aria-labelledby="t-parcerias">
     <h2 id="t-parcerias">Quer o Niet na tua marca?</h2>
-    <p class="intro">Humor que roda no orgânico: mais de 100 mil visualizações num episódio, sem um real de anúncio. Bora pensar algo junto.</p>
+    <p class="intro">Humor que roda no orgânico: 123 mil visualizações num episódio, sem um real de anúncio. Vê os formatos e bora pensar algo junto.</p>
     <div class="botoes">
-      <a class="botao cheio" href="https://ig.me/m/amordeniet">Falar sobre parceria no direct</a>
+      <a class="botao cheio" href="marcas/">Ver o programa para marcas</a>
+      <a class="botao" href="https://ig.me/m/amordeniet">Falar sobre parceria no direct</a>
     </div>
   </section>
 
